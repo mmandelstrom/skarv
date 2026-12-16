@@ -149,6 +149,8 @@ Skarv is currently in its initial development phase.
 
 The development environment has been verified, and the initial repository structure, licensing and project management infrastructure have been set up.
 
+The build system, CLI and hardware access functionality are not yet implemented.
+
 ## Roadmap
 
 Development progress and individual tasks are tracked through:
