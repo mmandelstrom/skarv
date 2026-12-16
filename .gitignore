@@ -1,0 +1,35 @@
+# Build directories
+/build*/
+
+# CMake-generated files
+CMakeCache.txt
+CMakeFiles/
+
+# CMake local presets
+CMakeUserPresets.json
+
+# Objectfiles
+*.o
+*.obj
+
+# Compiled libraries
+*.a
+*.so
+
+# Temporary files
+*.tmp
+/temp
+
+# Env and local-configs
+.env
+.env.*
+!.env.example
+
+# Core- & memdumps
+/core
+!/core/
+/core.[0-9]*
+vgcore.*
+*.dmp
+*.mdmp
+*.heapdump
