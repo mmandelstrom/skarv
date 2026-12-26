@@ -1,4 +1,3 @@
-
 ---
 name: Development Task
 about: Define a development task for Skarv
@@ -30,4 +29,3 @@ Relevant design decisions, constraints or technical details.
 ## Out of Scope
 
 What should not be implemented as part of this task?
-

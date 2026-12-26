@@ -1,4 +1,3 @@
-
 ---
 name: Bug Report
 about: Report unexpected behavior in Skarv
@@ -41,4 +40,3 @@ Do not include credentials or sensitive information.
 
 - [ ] The reported issue is resolved.
 - [ ] Regression tests are added where applicable.
-
